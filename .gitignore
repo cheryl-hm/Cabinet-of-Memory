@@ -1,0 +1,20 @@
+﻿# 虚拟环境
+.venv/
+venv/
+env/
+
+# 数据库文件
+*.db
+*.sqlite
+
+# IDE 配置文件
+.idea/
+.vscode/
+PyCharm 2026.2.3/
+
+# 数据文件夹（如果你想把 data 里的小文件传上去，可以删掉下面这行）
+data/
+
+# 缓存文件
+__pycache__/
+*.pyc
